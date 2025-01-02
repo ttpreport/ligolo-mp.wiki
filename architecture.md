@@ -1,0 +1,13 @@
+## General idea
+
+An operator connects to Ligolo-ng server using the client binary. Next, on a compromised machine, operator runs an **agent** - generated binary implant, which is immediately visible on the dashboard. Then you want to configure **routes** that will be the way operators address the target network or machine. Finally, to enable the pivot, operator starts a **relay** - a network connection between Ligolo-mp server and an agent. Operator can also create **redirectors** to, for example, chain connections through agents in cases where target machine can't directly reach the server.
+
+## Singleplayer setup
+
+You still need both server and client. You run both on the same machine, achieving an effect of singleplayer environment. As already mentioned, all the additional features of Ligolo-mp lead to a more complex setup, which is most likely not worth it for a small engagement and/or single-person team.
+
+## Multiplayer setup
+
+While you can just run everything on your laptop, the focus of this solution is multiplayer. So, it's expected that the engagement is operated via attack infrastructure (i.e. C2 servers, phshing infrastructure, etc) and operators share all the pivots via a specialized attack machine. The way operators tunnel their traffic to this attack machine is out of scope of Ligolo-mp - you can use your wireguard, openvpn or even just sshuttle tunnel, whatever your team sees fit. This type of setup is depicted on the diagram below:
+
+![Architecture Diagram](https://github.com/ttpreport/ligolo-mp/blob/main/doc/diagram.png)
