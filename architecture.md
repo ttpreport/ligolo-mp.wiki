@@ -12,7 +12,7 @@ While you can just run everything on your laptop, the focus of this solution is 
 
 ![Architecture Diagram](https://github.com/ttpreport/ligolo-mp/blob/v2.0.0-wip/doc/diagram.png)
 
-Here, all the operators end up with effectively flat target network: they can address both 192.168.15.0/26 and 10.10.10.0/24 as if they are on the same network as all of them. Furthermore, additional loopback route allows to address machine 192.168.15.100 as if they are on that machine itself (e.g. accessing services that listen on 127.0.0.1).
+In this example, all the operators end up with effectively flat target network: they can address both 192.168.15.0/26 and 10.10.10.0/24 as if they are on the same network as all of them. Furthermore, additional loopback route allows to address machine 192.168.15.100 as if they are on that machine itself (e.g. accessing services that listen on 127.0.0.1).
 
 ## Next steps
 
