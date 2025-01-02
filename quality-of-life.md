@@ -1,6 +1,10 @@
 ## Automated TUN management
 
+## Persistent agent configuration
 
+## Flexible loopback routing
+
+## Proxy support
 
 ## At-a-glance visibility and ease of use
 
