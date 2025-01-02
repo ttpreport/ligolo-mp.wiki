@@ -1,7 +1,28 @@
 # Overview
-* [Introduction][introduction]
-* [Kudos][kudos]
+* [Introduction](https://github.com/ttpreport/ligolo-mp/wiki/introduction)
+* [Architecture](https://github.com/ttpreport/ligolo-mp/wiki/architecture)
+* [Caveats](https://github.com/ttpreport/ligolo-mp/wiki/caveats)
+* [Kudos](https://github.com/ttpreport/ligolo-mp/wiki/kudos)
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+# Server
+* Installation
+  * [Quick install](https://github.com/ttpreport/ligolo-mp/wiki/server-quick-install)
+  * [Manual install](https://github.com/ttpreport/ligolo-mp/wiki/server-manual-install)
+  * [Building from sources](https://github.com/ttpreport/ligolo-mp/wiki/server-build-sources)
+* [Configuration](https://github.com/ttpreport/ligolo-mp/wiki/server-configuration)
+
+# Client
+* Installation
+  * [Quick install](https://github.com/ttpreport/ligolo-mp/wiki/client-quick-install)
+  * [Building from sources](https://github.com/ttpreport/ligolo-mp/wiki/client-build-sources)
+* Usage
+  * [Managing credentials](https://github.com/ttpreport/ligolo-mp/wiki/credentials)
+  * Main dashboard
+    * [Overview](https://github.com/ttpreport/ligolo-mp/wiki/dashboard-overview)
+    * [Generating agents](https://github.com/ttpreport/ligolo-mp/wiki/dashboard-agents)
+    * [Managing routes](https://github.com/ttpreport/ligolo-mp/wiki/dashboard-routes)
+    * [Managing redirectors](https://github.com/ttpreport/ligolo-mp/wiki/dashboard-redirectors)
+  * Admin panel
+    * [Overview](https://github.com/ttpreport/ligolo-mp/wiki/admin-overview)
+    * [Managing operators](https://github.com/ttpreport/ligolo-mp/wiki/admin-operators)
+    * [Managing certificates](https://github.com/ttpreport/ligolo-mp/wiki/admin-certificates)
