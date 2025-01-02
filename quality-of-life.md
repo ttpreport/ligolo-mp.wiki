@@ -1,6 +1,6 @@
 ## Automated TUN management
 
-You don't need to worry about lower level networking primitives - the underlying TUN manipulation is taken care of by Ligolo-mp server. So you can focus on the more practical, things like declaratively define routes that will be translated into correct TUN configuration automatically.
+You don't need to worry about lower level networking primitives - the underlying TUN manipulation is taken care of by Ligolo-mp server. So you can focus on the more practical things like declarative definition of routes that will be translated into correct TUN(s) configuration automatically.
 
 ## Persistent agent configuration
 
