@@ -16,4 +16,4 @@ In this example, all the operators end up with effectively flat target network: 
 
 ## Next steps
 
-To get an idea of why you might want all this complexity, please continue to [Quality of Life features overview](https://github.com/ttpreport/ligolo-mp/wiki/quality-of-life)
+To get an idea of why you might want all this complexity, please continue to [Quality of Life features overview](https://github.com/ttpreport/ligolo-mp/wiki/quality-of-life). Or jump straight into [server setup](https://github.com/ttpreport/ligolo-mp/wiki/server-quick-install) or [client setup](https://github.com/ttpreport/ligolo-mp/wiki/client-quick-install).
