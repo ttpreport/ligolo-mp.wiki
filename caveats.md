@@ -2,7 +2,7 @@
 
 Because the agent is running without privileges, it's not possible to forward raw packets. When you perform a NMAP SYN-SCAN, a TCP connect() is performed on the agent.
 
-When using nmap, you should use --unprivileged or -PE to avoid false positives.
+When using nmap, you should use `--unprivileged` or `-PE` to avoid false positives.
 
 ## Privileges required
 
