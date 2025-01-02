@@ -1,6 +1,7 @@
 # Overview
 * [Introduction](https://github.com/ttpreport/ligolo-mp/wiki/introduction)
 * [Architecture](https://github.com/ttpreport/ligolo-mp/wiki/architecture)
+* [Quality of Life](https://github.com/ttpreport/ligolo-mp/wiki/quality-of-life)
 * [Caveats](https://github.com/ttpreport/ligolo-mp/wiki/caveats)
 * [Kudos](https://github.com/ttpreport/ligolo-mp/wiki/kudos)
 
