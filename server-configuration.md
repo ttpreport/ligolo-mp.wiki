@@ -18,7 +18,5 @@ All of the server parameters are controlled via command-line arguments to the se
 To change the agent listening address and enable debug logging, you need to change systemd service definition:
 
 ```systemd
-...
 ExecStart=/root/ligolo-mp-server -daemon -agent-addr "192.168.13.37:4444" -v
-...
 ```
