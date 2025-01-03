@@ -18,4 +18,4 @@ The script will create the initial admin user and tell you where to find its con
 $ ligolo-mp
 ```
 
-And proceed to [admin panel overview](https://github.com/ttpreport/ligolo-mp/wiki/admin-overview) or dive deeper into available [server configuration options](https://github.com/ttpreport/ligolo-mp/wiki/server-configuration).
+Then follow [credentials management guide](https://github.com/ttpreport/ligolo-mp/wiki/credentials) to add that admin config to the client and proceed to [admin panel overview](https://github.com/ttpreport/ligolo-mp/wiki/admin-overview) or dive deeper into available [server configuration options](https://github.com/ttpreport/ligolo-mp/wiki/server-configuration).
