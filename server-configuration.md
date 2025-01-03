@@ -15,7 +15,7 @@ All of the server parameters are controlled via command-line arguments to the se
 
 ## Examples
 
-To change the agent listening address and enable debug logging, you need to change systemd serviced definition:
+To change the agent listening address and enable debug logging, you need to change systemd service definition:
 
 ```systemd
 ...
