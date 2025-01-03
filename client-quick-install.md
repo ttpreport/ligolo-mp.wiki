@@ -6,5 +6,5 @@ Basically, you are done. There is no explicit installation required, the bootstr
 
 For ease of use, you can put the binary somewhere in your `$PATH`, like `/usr/local/bin`.
 
-> ![NOTE]
+> [!NOTE]
 > Client configuration is stored in your `$HOME` folder, so running the client with different users will yield different and separate configurations
