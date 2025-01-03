@@ -14,4 +14,8 @@ An agent is currently has an option to be built for Windows, Linux and MacOS - t
 
 A client is more or less the same story as agent - let me know as well.
 
-The server is currently Linux-only, which can also be expanded, but I personally didn't feel the need - let me know in the issues if you think otherwise. 
+The server is currently Linux-only, which can also be expanded, but I personally didn't feel the need - let me know in the issues if you think otherwise.
+
+## Next steps
+
+While not necessary for onboarding, I think it's important to give [kudos](https://github.com/ttpreport/ligolo-mp/wiki/kudos) to people without whose work, Ligolo-mp probably wouldn't exist. Afterwards, jump straight into [server setup](https://github.com/ttpreport/ligolo-mp/wiki/server-quick-install) or [client setup](https://github.com/ttpreport/ligolo-mp/wiki/client-quick-install).
