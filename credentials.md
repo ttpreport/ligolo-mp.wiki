@@ -19,4 +19,4 @@ Select the credentials you want to delete with arrow keys and open up the contex
 
 ![Credentials Menu](https://github.com/ttpreport/ligolo-mp/blob/v2.0.0-wip/doc/credentials-3.png)
 
-Navigate to "Remove" option and select it by pressing `Enter`.
+Navigate to "Remove" option with arrow buttons and select it by pressing `Enter`.
