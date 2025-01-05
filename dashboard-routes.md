@@ -1,0 +1,1 @@
+Route management is done via sessions pane. 
