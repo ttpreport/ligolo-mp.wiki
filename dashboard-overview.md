@@ -12,7 +12,7 @@ This is a purely informational pane that shows currently connected user and the 
 
 This is probably the most important pane that lists all the sessions, their metadata and state. The selection highlight is synchronized among sessions, routes and redirectors so you can quickly analyze the connectivity dependencies when required.
 
-This pane's context menu also provides means to change sessions' alias, create additional routes and redirectors:
+This pane's context menu also provides means to start and stop the relay, change sessions' alias, create additional routes and redirectors:
 
 ![Session Menu](https://github.com/ttpreport/ligolo-mp/blob/v2.0.0-wip/doc/dashboard-3.png)
 
