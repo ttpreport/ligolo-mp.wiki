@@ -2,7 +2,7 @@ Routes control which CIDRs are going to be routed through the target session. Yo
 
 Any route can be marked as "loopback route", which means that if for your sessiom with a machine with internal address of `10.20.30.40` you add a loopback route of `10.20.30.40/32`, calling an address `10.20.30.40:25` from your server will actually call `localhost:25` of `10.20.30.40` machine. This completely eliminates the need for port forwarding, since you can access local ports with loopback routes.
 
-## Creating routes
+## Creating route
 
 While in sessions pane, select a session you want to add a route to and access context menu by pressing `Enter`:
 
@@ -14,6 +14,6 @@ Select `Add route` and you will be presented with the form:
 
 Here, you can specify a CIDR and optionally mark it as a loopback route. The route will be applied once the relay is active.
 
-## Removing routes
+## Removing route
 
 Navigate to the routes pane by pressing `Tab`, then select a route you want to remove and access context menu by pressing `Enter`. The only option available there is "Remove".
