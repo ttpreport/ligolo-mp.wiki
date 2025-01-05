@@ -5,7 +5,7 @@ This is the main window of Ligolo-mp. It gives both at-a-glance understanding of
 There are 6 panes, 4 of which are interactive. You can navigate between panes by pressing `Tab`.
 
 > [!NOTE]
-> All the sessions configurations (relay status, routes, redirectors, etc) can be configured regardless of wether the agent is connected or not. If the configuration is done offline, it will be synchronized once agent is back online.
+> All the session configurations (relay status, routes, redirectors, etc) can be configured regardless of wether the agent is connected or not. If the configuration is done offline, it will be synchronized once agent is back online.
 
 ## Server
 
