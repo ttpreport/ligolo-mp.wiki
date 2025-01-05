@@ -41,3 +41,5 @@ This is functionally the same as routes, but represents redirectors.
 Its context menu allows for deletion of selected route.
 
 ## Log
+
+A list of recent events. Might come in handy if, for example, you need to figure out if the session was terminated by another operator or died unexpectedly.
