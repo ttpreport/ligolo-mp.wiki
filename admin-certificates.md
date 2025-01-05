@@ -1,0 +1,1 @@
+Certificate management is currently only allows to regenerate root certificates. In the future, it might be possible to revoke certificates of individual agents, but since I haven't yet found a good use for this function, I decided to push it back to the backlog for now. Let me know in the issues if this is something that you need.
