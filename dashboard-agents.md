@@ -13,3 +13,6 @@ There are several options that you can tweak for your implant:
 | OS | Target OS for implant to run on |
 | Arch | Target architecture for implant to run on |
 | Obfuscate | This can be set to produce obfuscated binary. This uses [Garble](https://github.com/moloch--/garble) |
+
+> [!NOTE]
+> The compilation of the agent happens on the server's side, the client simply receives a final binary and saves it to the specified place
