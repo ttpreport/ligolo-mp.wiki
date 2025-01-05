@@ -16,6 +16,8 @@ To add new operator, access new operator form by pressing `Ctrl + n`:
 
 ![New Operator Form](https://github.com/ttpreport/ligolo-mp/blob/v2.0.0-wip/doc/admin-3.png)
 
+You can specify operator's name (must be unique), the address of the server that operator can reach with their client and wether you want them to have administrative privileges. After creating an operator, you can export it to a file as described above.
+
 ## Certificate management
 
 Certificate management is currently only allows to regenerate root certificates. In the future, it might be possible to revoke certificates of individual agents, but since I haven't yet found a good use for this function, I decided to push it back to the backlog for now. Let me know in the issues if this is something that you need.
