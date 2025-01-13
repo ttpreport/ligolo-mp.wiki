@@ -18,6 +18,12 @@ It doesn't really matter where you put it, but let's say you put it in `/root/li
 
 ## Bootstrapping the server
 
+First, unpack the assets (agent template, golang runtime, etc):
+
+```sh
+$ /root/ligolo-mp-server -unpack
+```
+
 You need to create the initial administrative user to start managing the rest, you can create it with:
 
 ```sh
