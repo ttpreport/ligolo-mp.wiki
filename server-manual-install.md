@@ -24,7 +24,7 @@ First, unpack the assets (agent template, golang runtime, etc):
 $ /root/ligolo-mp-server -unpack
 ```
 
-You need to create the initial administrative user to start managing the rest, you can create it with:
+Then, create the initial administrative user to start managing the rest, you can create it with:
 
 ```sh
 $ /root/ligolo-mp-server -init-operators -operator-addr "$SERVER_ADDR:58008"
