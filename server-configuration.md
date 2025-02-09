@@ -4,7 +4,6 @@ All of the server parameters are controlled via command-line arguments to the se
 
 | Flag | Default value | Description |
 | ---- | ------------- | ----------- |
-| daemon | `false` | Run in daemon mode (runs RPC server, agent server, etc) |
 | unpack | `false` | Run server assets unpacking only |
 | init-operators | `false` | Run operator initialization procedure only (creates a first admin if none exists) |
 | v | `false` | Enabled verbose debug logging |
