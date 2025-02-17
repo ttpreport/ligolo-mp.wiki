@@ -18,4 +18,4 @@ The server is currently Linux-only, which can also be expanded, but I personally
 
 ## Next steps
 
-While not necessary for onboarding, I think it's important to give [kudos](https://github.com/ttpreport/ligolo-mp/wiki/kudos) to people without whose work, Ligolo-mp probably wouldn't exist. Afterwards, jump straight into [server setup](https://github.com/ttpreport/ligolo-mp/wiki/server-quick-install) or [client setup](https://github.com/ttpreport/ligolo-mp/wiki/client-quick-install).
+While not necessary for onboarding, I think it's important to give [kudos](https://github.com/ttpreport/ligolo-mp/wiki/kudos) to people without whose work, Ligolo-MP probably wouldn't exist. Afterwards, jump straight into [server setup](https://github.com/ttpreport/ligolo-mp/wiki/server-quick-install) or [client setup](https://github.com/ttpreport/ligolo-mp/wiki/client-quick-install).
