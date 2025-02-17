@@ -6,6 +6,8 @@ An operator connects to Ligolo-ng server using the client binary. Next, on a com
 
 Singleplayer mode basically combines the client and the team server capabilities on the same machine, but all of that is seamless: you just need to run the Ligolo-MP binary and use it exactly the same way you would in multiplayer mode.
 
+Why do you need a separate client binary then? This is only due to the fact that the server currently supports Linux only and having separate client binary that supports more operating systems helps avoiding confusion. It will converge into single binary if I decide to implement server functionality for other architectures.
+
 ## Multiplayer setup
 
 While you can just run everything on your laptop, one of the main benefits of this solution is multiplayer. In that case, it's expected that the engagement is operated via attack infrastructure (i.e. C2 servers, phishing infrastructure, etc) and operators share all the pivots via a specialized attack machine. The way operators tunnel their traffic to this attack machine is out of scope of Ligolo-MP - you can use your wireguard, openvpn or even just sshuttle tunnel, whatever your team sees fit. This type of setup is depicted on the diagram below:
