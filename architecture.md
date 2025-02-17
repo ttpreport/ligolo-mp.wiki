@@ -8,7 +8,7 @@ Singleplayer mode basically combines the client and the team server capabilities
 
 ## Multiplayer setup
 
-While you can just run everything on your laptop, the focus of this solution is multiplayer. So, it's expected that the engagement is operated via attack infrastructure (i.e. C2 servers, phishing infrastructure, etc) and operators share all the pivots via a specialized attack machine. The way operators tunnel their traffic to this attack machine is out of scope of Ligolo-mp - you can use your wireguard, openvpn or even just sshuttle tunnel, whatever your team sees fit. This type of setup is depicted on the diagram below:
+While you can just run everything on your laptop, one of the main benefits of this solution is multiplayer. In that case, it's expected that the engagement is operated via attack infrastructure (i.e. C2 servers, phishing infrastructure, etc) and operators share all the pivots via a specialized attack machine. The way operators tunnel their traffic to this attack machine is out of scope of Ligolo-MP - you can use your wireguard, openvpn or even just sshuttle tunnel, whatever your team sees fit. This type of setup is depicted on the diagram below:
 
 ![Architecture Diagram](https://github.com/ttpreport/ligolo-mp/blob/v2.0.0-wip/doc/diagram.png)
 
