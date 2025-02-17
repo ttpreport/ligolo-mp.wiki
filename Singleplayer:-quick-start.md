@@ -1,1 +1,10 @@
-# Quick start
+## Getting the binary
+
+The easiest way is to download the appropriate one from [releases page](https://github.com/ttpreport/ligolo-mp/releases), otherwise you can [build it yourself](https://github.com/ttpreport/ligolo-mp/wiki/server-build-sources).
+
+Basically, you are done. There is no explicit installation required, the bootstrapping will happen once you first run the client and it doesn't require any input.
+
+For ease of use, you can put the binary somewhere in your `$PATH`, like `/usr/local/bin`.
+
+> [!NOTE]
+> Client configuration is stored in your `$HOME` folder, so running the client with different system users will yield different and separate configurations
