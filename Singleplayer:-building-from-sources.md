@@ -1,0 +1,1 @@
+Since singleplayer mode boils down to running the main binary for both server and client, you just need to build the server binary as described [here](https://github.com/ttpreport/ligolo-mp/wiki/server-build-sources).
