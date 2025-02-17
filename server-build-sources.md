@@ -45,12 +45,6 @@ cd artifacts/agent && zip -r ../agent.zip .
 GOOS=linux GOARCH=amd64 CGO_ENABLED=0 go build -mod=vendor -trimpath -o ligolo-server ./cmd/server/
 ```
 
-### Build client
-
-```sh
-GOOS=linux GOARCH=amd64 CGO_ENABLED=0 go build -mod=vendor -trimpath -o ligolo-client_linux ./cmd/client/
-```
-
 ## Next steps
 
-Since you have the binaries now, to complete the installation, you might want to follow [manual server installation guide](https://github.com/ttpreport/ligolo-mp/wiki/server-manual-install) next.
+Since you have the binary now, to complete the installation, you might want to follow [manual server installation guide](https://github.com/ttpreport/ligolo-mp/wiki/server-manual-install) next.
