@@ -1,4 +1,4 @@
-The repo includes a simple installer in a form of `install.sh` script, that will perform all the required steps on the most Linux systems:
+The repo includes a simple installer in a form of `install_server.sh` script, that will perform all the required steps on the most Linux systems:
 
 * Install system dependencies
 * Download latest binaries
