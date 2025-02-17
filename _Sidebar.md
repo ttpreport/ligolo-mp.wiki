@@ -23,6 +23,7 @@
     * [Building from sources](https://github.com/ttpreport/ligolo-mp/wiki/client-build-sources)
 
 # User guide
+  * [Overview](https://github.com/ttpreport/ligolo-mp/wiki/User-guide:-overview)
   * [Managing credentials](https://github.com/ttpreport/ligolo-mp/wiki/credentials)
   * Main dashboard
     * [Overview](https://github.com/ttpreport/ligolo-mp/wiki/dashboard-overview)
