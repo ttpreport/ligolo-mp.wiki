@@ -42,7 +42,7 @@ cd artifacts/agent && zip -r ../agent.zip .
 ### Build server
 
 ```sh
-GOOS=linux GOARCH=amd64 CGO_ENABLED=0 go build -mod=vendor -trimpath -o ligolo-server ./cmd/server/
+GOOS=linux GOARCH=amd64 CGO_ENABLED=0 go build -mod=vendor -trimpath -o ligolo-mp ./cmd/server/
 ```
 
 ## Next steps
