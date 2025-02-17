@@ -1,4 +1,4 @@
-# Welcome to the Ligolo-mp wiki!
+# Welcome to the Ligolo-MP wiki!
 
 If you don't know where to start, [introduction](https://github.com/ttpreport/ligolo-mp/wiki/introduction) is probably the best place.
 
