@@ -5,7 +5,7 @@ The easiest way is to download the appropriate one from [releases page](https://
 > [!IMPORTANT]
 You need the main, server binary `ligolo-mp`, not the client!
 
-Basically, you are done. There is no explicit installation required, the bootstrapping will happen once you first run the client and it doesn't require any input.
+Basically, you are done. Main binary packages both server and client and it will run everything seamlessly for you. There is no explicit installation required, the bootstrapping will happen once you first run the binary and it doesn't require any input.
 
 For ease of use, you can put the binary somewhere in your `$PATH`, like `/usr/local/bin`.
 
