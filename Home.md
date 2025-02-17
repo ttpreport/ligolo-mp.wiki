@@ -12,4 +12,4 @@ To pivot together with friends or just use external attack infrastructure you wi
 For instructions to set up the server, proceed to [server setup](https://github.com/ttpreport/ligolo-mp/wiki/server-quick-install).
 
 ### Connecting to the team
-If you are an operator, most likely you need either [client setup](https://github.com/ttpreport/ligolo-mp/wiki/server-quick-install) or [usage guide](https://github.com/ttpreport/ligolo-mp/wiki/credentials), or both? It is strongly recommended to read [introduction](https://github.com/ttpreport/ligolo-mp/wiki/introduction) beforehand anyway, otherwise the terminology in the rest of the guide might throw you off.
+If you are an operator, most likely you need either [client setup](https://github.com/ttpreport/ligolo-mp/wiki/client-quick-install) or [usage guide](https://github.com/ttpreport/ligolo-mp/wiki/credentials), or both? It is strongly recommended to read [introduction](https://github.com/ttpreport/ligolo-mp/wiki/introduction) beforehand anyway, otherwise the terminology in the rest of the guide might throw you off.
