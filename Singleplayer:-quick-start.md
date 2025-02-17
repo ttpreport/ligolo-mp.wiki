@@ -11,3 +11,5 @@ For ease of use, you can put the binary somewhere in your `$PATH`, like `/usr/lo
 
 > [!NOTE]
 > Client configuration is stored in your `$HOME` folder, so running the client with different system users will yield different and separate configurations
+
+Once you have the binary, check out the [user guide](https://github.com/ttpreport/ligolo-mp/wiki/User-guide:-overview).
