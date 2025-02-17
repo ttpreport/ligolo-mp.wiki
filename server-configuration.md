@@ -4,8 +4,7 @@ All of the server parameters are controlled via command-line arguments to the se
 
 | Flag | Default value | Description |
 | ---- | ------------- | ----------- |
-| unpack | `false` | Run server assets unpacking only |
-| init-operators | `false` | Run operator initialization procedure only (creates a first admin if none exists) |
+| daemon | `false` | Enable daemon mode |
 | v | `false` | Enabled verbose debug logging |
 | agent-addr | `0.0.0.0:11601` | An interface and a port to which agents will connect to |
 | operator-addr | `0.0.0.0:58008` | An interface and a port to which operators will connect to |
