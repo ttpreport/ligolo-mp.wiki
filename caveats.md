@@ -10,11 +10,11 @@ While both client and agent do not require any special privileges, on the Ligolo
 
 ## OS support
 
-An agent is currently has an option to be built for Windows, Linux and MacOS - there's no technical limitation, just the machines I encounter the most in my work. If you need something else added, please let me know via an issue.
+An agent is currently has an option to be built for Windows, Linux and MacOS - there's no technical limitation, just the machines I encounter the most in my work. If you need something else added, please let me know by creating an issue.
 
 A client is more or less the same story as agent - let me know as well.
 
-The server is currently Linux-only, which can also be expanded, but I personally didn't feel the need - let me know in the issues if you think otherwise.
+The server is currently Linux-only, which can also be expanded, but I personally don't feel the need - let me know in the issues if you think otherwise.
 
 ## Next steps
 
