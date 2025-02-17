@@ -2,6 +2,9 @@
 
 The easiest way is to download the appropriate one from [releases page](https://github.com/ttpreport/ligolo-mp/releases), otherwise you can [build it yourself](https://github.com/ttpreport/ligolo-mp/wiki/server-build-sources).
 
+> [!IMPORTANT]
+You need the main, server binary `ligolo-mp`, not the client!
+
 Basically, you are done. There is no explicit installation required, the bootstrapping will happen once you first run the client and it doesn't require any input.
 
 For ease of use, you can put the binary somewhere in your `$PATH`, like `/usr/local/bin`.
