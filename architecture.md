@@ -1,6 +1,6 @@
 ## General idea
 
-An operator connects to Ligolo-ng server using the client binary. Next, on a compromised machine, operator runs an **agent** - generated binary implant, which establishes a **session** with the server. This is immediately visible on the dashboard. Then you want to configure **routes** that will be the way operators address the target network or machine. Finally, to enable the pivot, operator starts a **relay** - a network connection between Ligolo-mp server and an agent. Operator can also create **redirectors** to, for example, chain connections through agents in cases where target machine can't directly reach the server.
+An operator connects to Ligolo-MP server using the client binary. Next, on a compromised machine, operator runs an **agent** - generated binary implant, which establishes a **session** with the server. This is immediately visible on the dashboard. Then you want to configure **routes** that will be the way operators address the target network or machine. Finally, to enable the pivot, operator starts a **relay** - a network connection between Ligolo-mp server and an agent. Operator can also create **redirectors** to, for example, chain connections through agents in cases where target machine can't directly reach the server.
 
 ## Singleplayer setup
 
