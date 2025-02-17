@@ -1,9 +1,9 @@
+> [!IMPORTANT]
+You need the main, server binary `ligolo-mp`, not the client!
+
 ## Getting the binary
 
 The easiest way is to download the appropriate one from [releases page](https://github.com/ttpreport/ligolo-mp/releases), otherwise you can [build it yourself](https://github.com/ttpreport/ligolo-mp/wiki/Singleplayer:-building-from-sources).
-
-> [!IMPORTANT]
-You need the main, server binary `ligolo-mp`, not the client!
 
 Basically, you are done. Main binary packages both server and client and it will run everything seamlessly for you. There is no explicit installation required, the bootstrapping will happen once you first run the binary and it doesn't require any input.
 
