@@ -1,6 +1,6 @@
 ## Getting the binary
 
-The easiest way is to download the appropriate one from [releases page](https://github.com/ttpreport/ligolo-mp/releases), otherwise you can [build it yourself](https://github.com/ttpreport/ligolo-mp/wiki/server-build-sources).
+The easiest way is to download the appropriate one from [releases page](https://github.com/ttpreport/ligolo-mp/releases), otherwise you can [build it yourself](https://github.com/ttpreport/ligolo-mp/wiki/Singleplayer:-building-from-sources).
 
 > [!IMPORTANT]
 You need the main, server binary `ligolo-mp`, not the client!
