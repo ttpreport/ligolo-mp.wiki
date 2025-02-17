@@ -6,7 +6,7 @@ If you don't know where to start, [introduction](https://github.com/ttpreport/li
 If you just want to have seamless pivoting experience for yourself only, proceed to [singleplayer setup](#).
 
 ## Multiplayer
-To pivot together with friends or just use external attack infrastructure you will need to [set up separate server](#setting-up-the-server) and client. If you just need to connect to existing infrastructure, proceed to [client setup](#connecting-to-the-team).
+To pivot together with friends or just use external attack infrastructure you will need to [set up separate server](#setting-up-the-server) and client. If you just need to connect to existing infrastructure, proceed to instructions for [connecting to the team](#connecting-to-the-team).
 
 ### Setting up the server
 For instructions to set up the server, proceed to [server setup](https://github.com/ttpreport/ligolo-mp/wiki/server-quick-install).
