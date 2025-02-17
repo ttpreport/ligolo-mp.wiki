@@ -6,7 +6,7 @@
 * [Kudos](https://github.com/ttpreport/ligolo-mp/wiki/kudos)
 
 # Singleplayer
-* Quick start
+* [Quick start](https://github.com/ttpreport/ligolo-mp/wiki/Singleplayer:-quick-start)
 
 # Multiplayer
 * Server
