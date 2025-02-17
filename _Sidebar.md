@@ -5,18 +5,23 @@
 * [Caveats](https://github.com/ttpreport/ligolo-mp/wiki/caveats)
 * [Kudos](https://github.com/ttpreport/ligolo-mp/wiki/kudos)
 
-# Server
-* Installation
-  * [Quick install](https://github.com/ttpreport/ligolo-mp/wiki/server-quick-install)
-  * [Manual install](https://github.com/ttpreport/ligolo-mp/wiki/server-manual-install)
-  * [Building from sources](https://github.com/ttpreport/ligolo-mp/wiki/server-build-sources)
-* [Configuration](https://github.com/ttpreport/ligolo-mp/wiki/server-configuration)
+# Singleplayer
+* Quick start
 
-# Client
-* Installation
-  * [Quick install](https://github.com/ttpreport/ligolo-mp/wiki/client-quick-install)
-  * [Building from sources](https://github.com/ttpreport/ligolo-mp/wiki/client-build-sources)
-* Usage
+# Multiplayer
+* Server
+  * Installation
+    * [Quick install](https://github.com/ttpreport/ligolo-mp/wiki/server-quick-install)
+    * [Manual install](https://github.com/ttpreport/ligolo-mp/wiki/server-manual-install)
+    * [Building from sources](https://github.com/ttpreport/ligolo-mp/wiki/server-build-sources)
+  * [Configuration](https://github.com/ttpreport/ligolo-mp/wiki/server-configuration)
+
+* Client
+  * Installation
+    * [Quick install](https://github.com/ttpreport/ligolo-mp/wiki/client-quick-install)
+    * [Building from sources](https://github.com/ttpreport/ligolo-mp/wiki/client-build-sources)
+
+# User guide
   * [Managing credentials](https://github.com/ttpreport/ligolo-mp/wiki/credentials)
   * Main dashboard
     * [Overview](https://github.com/ttpreport/ligolo-mp/wiki/dashboard-overview)
