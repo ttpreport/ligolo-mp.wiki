@@ -4,7 +4,7 @@ An operator connects to Ligolo-ng server using the client binary. Next, on a com
 
 ## Singleplayer setup
 
-You still need both server and client. You run both on the same machine, achieving an effect of singleplayer environment. As already mentioned, all the additional features of Ligolo-mp lead to a more complex setup, which is most likely not worth it for a small engagement and/or single-person team.
+Singleplayer mode basically combines the client and the team server capabilities on the same machine, but all of that is seamless: you just need to run the Ligolo-MP binary and use it exactly the same way you would in multiplayer mode.
 
 ## Multiplayer setup
 
