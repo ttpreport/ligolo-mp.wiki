@@ -7,6 +7,7 @@
 
 # Singleplayer
 * [Quick start](https://github.com/ttpreport/ligolo-mp/wiki/Singleplayer:-quick-start)
+* [Building from sources](https://github.com/ttpreport/ligolo-mp/wiki/SIngleplayer:-build-sources)
 
 # Multiplayer
 * Server
