@@ -10,7 +10,7 @@ So, either run the script directly or invoke it via make:
 $ sudo make install
 ```
 
-The script will create the initial admin user. You can connect to the local instance by running the server binary, as it can also work as a client:
+You can connect to the local instance by running the server binary, as it can also work as a client:
 
 ```sh
 $ sudo ligolo-mp
