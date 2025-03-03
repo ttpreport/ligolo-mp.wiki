@@ -13,22 +13,20 @@ If you want to tweak some flags or versions used, you can follow the makefile st
 ### Packaging golang environment
 
 ```sh
-export GO_VER = 1.23.5
+export GO_VER = 1.20
 export BLOAT_FILES = AUTHORS CONTRIBUTORS PATENTS VERSION favicon.ico robots.txt SECURITY.md CONTRIBUTING.md LICENSE README.md ./doc ./test ./api ./misc
-export GARBLE_VER = 1.23.5
+export GARBLE_VER = 0.10.1
 
-cd artifacts && curl -L --output go$(GO_VER).linux-amd64.tar.gz https://dl.google.com/go/go$(GO_VER).linux-amd64.tar.gz
-cd artifacts && tar xvf go$(GO_VER).linux-amd64.tar.gz
+cd artifacts && curl -L --output go$(GO_VER).$(TARGET_OS)-$(TARGET_ARCH).tar.gz https://dl.google.com/go/go$(GO_VER).$(TARGET_OS)-$(TARGET_ARCH).tar.gz
+cd artifacts && tar xvf go$(GO_VER).$(TARGET_OS)-$(TARGET_ARCH).tar.gz
 cd artifacts/go && rm -rf $(BLOAT_FILES)
-rm -f artifacts/go/pkg/tool/linux_amd64/doc
-rm -f artifacts/go/pkg/tool/linux_amd64/tour
-rm -f artifacts/go/pkg/tool/linux_amd64/test2json
-# Build garble
-cd artifacts/go/bin && curl -L --output garble https://github.com/ttpreport/garble/releases/download/v$(GARBLE_VER)/garble_linux_amd64 && chmod +x garble
-# Bundle
+rm -f artifacts/go/pkg/tool/$(TARGET_OS)_$(TARGET_ARCH)/doc
+rm -f artifacts/go/pkg/tool/$(TARGET_OS)_$(TARGET_ARCH)/tour
+rm -f artifacts/go/pkg/tool/$(TARGET_OS)_$(TARGET_ARCH)/test2json
+
+cd artifacts/go/bin && curl -L --output garble https://github.com/ttpreport/garble/releases/download/v$(GARBLE_VER)/garble_$(TARGET_OS)_$(TARGET_ARCH) && chmod +x garble
 cd artifacts && zip -r go.zip ./go
-# Clean up
-cd artifacts && rm -rf go go$(GO_VER).linux-amd64.tar.gz
+cd artifacts && rm -rf go go$(GO_VER).$(TARGET_OS)-$(TARGET_ARCH).tar.gz
 ```
 
 ### Packaging agent template
