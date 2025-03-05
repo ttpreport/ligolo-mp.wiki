@@ -2,14 +2,14 @@ Operators authenticate with the server using a certificate, which is packaged in
 
 When you run the Ligolo-mp client, the first that you see is the credentials manager:
 
-![Credentials Page](https://github.com/ttpreport/ligolo-mp/blob/v2.0.0-wip/doc/credentials-1.png)
+![Credentials Page](https://github.com/ttpreport/ligolo-mp/blob/main/doc/credentials-1.png)
 
 
 ## Adding credentials
 
 Since the credentials are shared as a file, the way to add credentials in a client is importing them. Press `Ctrl + n` to open credentials import window:
 
-![Credentials Import](https://github.com/ttpreport/ligolo-mp/blob/v2.0.0-wip/doc/credentials-2.png)
+![Credentials Import](https://github.com/ttpreport/ligolo-mp/blob/main/doc/credentials-2.png)
 
 Navigating with arrow buttons and `Enter` key, select the credentials file.
 
@@ -17,6 +17,6 @@ Navigating with arrow buttons and `Enter` key, select the credentials file.
 
 Select the credentials you want to delete with arrow keys and open up the context menu by pressing `Enter`:
 
-![Credentials Menu](https://github.com/ttpreport/ligolo-mp/blob/v2.0.0-wip/doc/credentials-3.png)
+![Credentials Menu](https://github.com/ttpreport/ligolo-mp/blob/main/doc/credentials-3.png)
 
 Navigate to "Remove" option with arrow buttons and select it by pressing `Enter`.
