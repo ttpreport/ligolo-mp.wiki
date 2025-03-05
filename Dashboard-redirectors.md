@@ -9,11 +9,11 @@ But of course, the functionality is very generic, so you can get creative and, f
 
 While in sessions pane, select a session you want to add a redirector to and access context menu by pressing `Enter`:
 
-![Session Menu](https://github.com/ttpreport/ligolo-mp/raw/v2.0.0-wip/doc/dashboard-3.png)
+![Session Menu](https://github.com/ttpreport/ligolo-mp/blob/main/doc/dashboard-3.png)
 
 Select `Add redirector` and you will be presented with the form:
 
-![Route Form](https://github.com/ttpreport/ligolo-mp/blob/v2.0.0-wip/doc/dashboard-5.png)
+![Route Form](https://github.com/ttpreport/ligolo-mp/blob/main/doc/dashboard-5.png)
 
 Here, you can specify a "from" - an address the redirector will listen to. Then, "to" - an address to redirect the traffic to. Then you select the type of redirector: TCP or UDP.
 
