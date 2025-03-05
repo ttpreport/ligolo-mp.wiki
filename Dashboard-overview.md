@@ -25,7 +25,7 @@ The colored flags serve as a visual representation of the state:
 
 This pane's context menu also provides means to start and stop the relay, change sessions' alias, create additional routes and redirectors:
 
-![Session Menu](https://github.com/ttpreport/ligolo-mp/blob/v2.0.0-wip/doc/dashboard-3.png)
+![Session Menu](https://github.com/ttpreport/ligolo-mp/blob/main/doc/dashboard-3.png)
 
 ## Interfaces
 
