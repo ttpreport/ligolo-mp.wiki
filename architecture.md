@@ -12,7 +12,7 @@ Why do you need a separate client binary then? This is only due to the fact that
 
 While you can just run everything on your laptop, one of the main benefits of this solution is multiplayer. In that case, it's expected that the engagement is operated via attack infrastructure (i.e. C2 servers, phishing infrastructure, etc) and operators share all the pivots via a specialized attack machine. The way operators tunnel their traffic to this attack machine is out of scope of Ligolo-MP - you can use your wireguard, openvpn or even just sshuttle tunnel, whatever your team sees fit. This type of setup is depicted on the diagram below:
 
-![Architecture Diagram](https://github.com/ttpreport/ligolo-mp/blob/v2.0.0-wip/doc/diagram.png)
+![Architecture Diagram](https://github.com/ttpreport/ligolo-mp/blob/main/doc/diagram.png)
 
 In this example, all the operators end up with effectively flat target network: they can address both 192.168.15.0/26 and 10.10.10.0/24 as if they are on the same network as all of them. Furthermore, additional loopback route allows to address machine 192.168.15.100 as if they are on that machine itself (e.g. accessing services that listen on 127.0.0.1).
 
