@@ -1,6 +1,6 @@
 To generate an agent, while on a dashboard page, press `Ctrl + n`. The agent generator form will pop up:
 
-![Generator Form](https://github.com/ttpreport/ligolo-mp/blob/v2.0.0-wip/doc/dashboard-2.png)
+![Generator Form](https://github.com/ttpreport/ligolo-mp/blob/main/doc/dashboard-2.png)
 
 There are several options that you can tweak for your implant:
 
