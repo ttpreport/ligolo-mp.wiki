@@ -9,11 +9,11 @@ Any route can be marked as "loopback route", which means that if for your sessio
 
 While in sessions pane, select a session you want to add a route to and access context menu by pressing `Enter`:
 
-![Session Menu](https://github.com/ttpreport/ligolo-mp/raw/v2.0.0-wip/doc/dashboard-3.png)
+![Session Menu](https://github.com/ttpreport/ligolo-mp/blob/main/doc/dashboard-3.png)
 
 Select `Add route` and you will be presented with the form:
 
-![Route Form](https://github.com/ttpreport/ligolo-mp/blob/v2.0.0-wip/doc/dashboard-4.png)
+![Route Form](https://github.com/ttpreport/ligolo-mp/blob/main/doc/dashboard-4.png)
 
 Here, you can specify a CIDR and optionally mark it as a loopback route. The route will be applied once the relay is active.
 
