@@ -15,7 +15,9 @@ Select `Add route` and you will be presented with the form:
 
 ![Route Form](https://github.com/ttpreport/ligolo-mp/blob/main/doc/dashboard-4.png)
 
-Here, you can specify a CIDR and optionally mark it as a loopback route. The route will be applied once the relay is active.
+Here, you can specify a CIDR, its priority and optionally mark it as a loopback route. Route priority works same as Linux's netlink - shortest range goes first (e.g. /32 takes priority over /24), and then lowest priority (metric) first if the prefix is the same.
+
+The route will be applied once the relay is active.
 
 ## Editing route
 
