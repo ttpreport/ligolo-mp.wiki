@@ -13,7 +13,7 @@ While in sessions pane, select a session you want to add a route to and access c
 
 Select `Add route` and you will be presented with the form:
 
-![Route Form](https://github.com/ttpreport/ligolo-mp/blob/main/doc/dashboard-4.png)
+![Route Form](https://raw.githubusercontent.com/ttpreport/ligolo-mp/refs/heads/main/doc/dashboard-4.png)
 
 Here, you can specify a CIDR, its priority and optionally mark it as a loopback route. Route priority works same as Linux's netlink - shortest range goes first (e.g. /32 takes priority over /24), and then lowest priority (metric) first if the prefix is the same.
 
