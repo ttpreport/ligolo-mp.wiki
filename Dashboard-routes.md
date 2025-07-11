@@ -17,6 +17,22 @@ Select `Add route` and you will be presented with the form:
 
 Here, you can specify a CIDR and optionally mark it as a loopback route. The route will be applied once the relay is active.
 
+## Editing route
+
+Navigate to the routes pane by pressing `Tab`, then select a route you want to remove and access context menu by pressing `Enter`:
+
+![Route menu](https://github.com/ttpreport/ligolo-mp/blob/main/doc/dashboard-9.png)
+
+Select edit and follow the same procedure as adding a new route.
+
+## Moving a route
+
+Navigate to the routes pane by pressing `Tab`, then select a route you want to remove and access context menu by pressing `Enter`, select `Move`:
+
+![Route move menu](https://github.com/ttpreport/ligolo-mp/blob/main/doc/dashboard-10.png)
+
+Select a session to move the route to from the dropdown and submit.
+
 ## Removing route
 
-Navigate to the routes pane by pressing `Tab`, then select a route you want to remove and access context menu by pressing `Enter`. The only option available there is "Remove".
+Navigate to the routes pane by pressing `Tab`, then select a route you want to remove and access context menu by pressing `Enter`. Select `Remove` route to permanently delete it.
