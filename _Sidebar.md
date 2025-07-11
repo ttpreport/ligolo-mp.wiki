@@ -30,6 +30,7 @@
     * [Generating agents](https://github.com/ttpreport/ligolo-mp/wiki/dashboard-agents)
     * [Managing routes](https://github.com/ttpreport/ligolo-mp/wiki/dashboard-routes)
     * [Managing redirectors](https://github.com/ttpreport/ligolo-mp/wiki/dashboard-redirectors)
+    * [Tracing routes](https://github.com/ttpreport/ligolo-mp/wiki/dashboard-traceroute)
   * Admin panel
     * [Overview](https://github.com/ttpreport/ligolo-mp/wiki/admin-overview)
     * [Managing operators](https://github.com/ttpreport/ligolo-mp/wiki/admin-operators)
