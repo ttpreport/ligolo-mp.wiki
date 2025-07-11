@@ -3,7 +3,7 @@ Routes control which CIDRs are going to be routed through the target session.
 Any route can be marked as "loopback route", which means that if for your sessiom with a machine with internal address of `10.20.30.40` you add a loopback route of `10.20.30.40/32`, calling an address `10.20.30.40:25` from your server will actually call `localhost:25` of `10.20.30.40` machine. This completely eliminates the need for port forwarding, since you can access local ports with loopback routes.
 
 > [!NOTE]
-> You can have unlimited amount of routes per session
+> Route priority works same as Linux's netlink - shortest range goes first (e.g. /32 takes priority over /24), and then lowest priority (metric) first if the prefix is the same.
 
 ## Creating route
 
@@ -15,7 +15,7 @@ Select `Add route` and you will be presented with the form:
 
 ![Route Form](https://raw.githubusercontent.com/ttpreport/ligolo-mp/refs/heads/main/doc/dashboard-4.png)
 
-Here, you can specify a CIDR, its priority and optionally mark it as a loopback route. Route priority works same as Linux's netlink - shortest range goes first (e.g. /32 takes priority over /24), and then lowest priority (metric) first if the prefix is the same.
+Here, you can specify a CIDR, its priority and optionally mark it as a loopback route.
 
 The route will be applied once the relay is active.
 
