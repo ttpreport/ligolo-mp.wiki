@@ -22,6 +22,9 @@
     * [Quick install](https://github.com/ttpreport/ligolo-mp/wiki/client-quick-install)
     * [Building from sources](https://github.com/ttpreport/ligolo-mp/wiki/client-build-sources)
 
+* Agent
+  * [Configuration](https://github.com/ttpreport/ligolo-mp/wiki/agent-configuration) 
+
 # User guide
   * [Overview](https://github.com/ttpreport/ligolo-mp/wiki/User-guide:-overview)
   * [Managing credentials](https://github.com/ttpreport/ligolo-mp/wiki/credentials)
