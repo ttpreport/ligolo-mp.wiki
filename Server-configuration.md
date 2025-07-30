@@ -10,6 +10,7 @@ All of the server parameters are controlled via command-line arguments to the se
 | operator-addr | `0.0.0.0:58008` | An interface and a port to which operators will connect to |
 | max-inflight | `4096` | Maximum number of in-flight connection attempts. Once the maximum is reached new incoming connection requests will be ignored |
 | max-connection | `1024` | Per tunnel connection pool size. Once the maximum is reached, new network packets will block until the pool is freed |
+| insecure-agents | `false` | Disable certificate verification for agents (insecure!) |
 
 ## Examples
 
