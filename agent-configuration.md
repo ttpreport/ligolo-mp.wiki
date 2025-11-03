@@ -5,11 +5,12 @@ Agent only supports one flag that is supposed to be used together with `insecure
 | Flag | Default value | Description |
 | ---- | ------------- | ----------- |
 | insecure | `false` | Disable server's certificate verification (insecure!) |
+| server | `` | Overrides the list of servers provided at build time. Expects same format: `ip:port` |
 
 ## Examples
 
 To make agent ignore server's certificate:
 
 ```sh
-$ ./agent -insecure
+$ ./agent -insecure -server 127.0.0.1:11601
 ```
