@@ -8,7 +8,7 @@ There are several options that you can tweak for your implant:
 | ------ | ----------- |
 | Save to | Full file path (incl. filename), where the implant will be stored |
 | Server | A list (one per line) of servers in a format of `ip:port` which will be used in round-robin fashion to try to establish a session |
-| Proxy | A proxy to be used for connection, in a format `protocol://host:port`. Supported protocols: HTTP, SOCKS5. If this option is configured, it will use only this proxy, ignoring any environment-based configuration the system might have |
+| Proxy | A proxy to be used for connection, in a format `protocol://host:port`. Supported protocols: HTTP(S), SOCKS5 and NTLM. If this option is configured, it will use only this proxy, ignoring any environment-based configuration the system might have. You can provide domain credentials like `DOMAIN/user` |
 | Ignore env proxy | This can be set to ignore system's environment-based proxy configuration and try to reach the server directly. This is only effective if you leave the proxy option empty |
 | OS | Target OS for implant to run on |
 | Arch | Target architecture for implant to run on |
