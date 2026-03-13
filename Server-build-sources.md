@@ -3,7 +3,7 @@
 You can build both server and client binary with make:
 
 ```sh
-$ make all
+$ make build
 ```
 
 ## Manual build
